@@ -9,6 +9,12 @@ hide:
 
 ### 🐛 Fixed
 
+- Fixed [Issue 168](https://github.com/milestonesys/MilestonePSTools/issues/168) where `Set-VmsHardwareDriver`
+  could throw an `InvokeMethodOnNull` error ("You cannot call a method on a null-valued expression") instead of a
+  clear message when the `-Driver` name or number could not be found on the first recording server. The
+  `HardwareDriverTransformAttribute` now throws a descriptive `PathNotFoundMIPException` for an unknown driver
+  name, matching how an unknown driver id is already handled.
+
 - Fixed an issue introduced in the previous release where the embedded `ImportExcel` module could be missing from
   packaged outputs. The build now fails when the embedded `ImportExcel` module is not present.
 

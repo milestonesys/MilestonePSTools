@@ -455,12 +455,15 @@ class HardwareDriverTransformAttribute : System.Management.Automation.ArgumentTr
                 switch ($obj.GetType()) {
                 ([int]) {
                         if (-not $driversById.ContainsKey($obj)) {
-                            throw [VideoOS.Platform.PathNotFoundMIPException]::new('Hardware driver with ID {0} not found on recording server "{1}".' -f $obj, $_)
+                            throw [VideoOS.Platform.PathNotFoundMIPException]::new('Hardware driver with ID {0} not found on recording server "{1}".' -f $obj, $rec.Name)
                         }
                         $driversById[$obj]
                     }
 
                 ([string]) {
+                        if (-not $driversByName.ContainsKey($obj)) {
+                            throw [VideoOS.Platform.PathNotFoundMIPException]::new('Hardware driver with name "{0}" not found on recording server "{1}".' -f $obj, $rec.Name)
+                        }
                         $driversByName[$obj]
                     }
 
