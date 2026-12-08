@@ -1,151 +1,146 @@
 {
-  "LastUpdated": "2026-11-03T01:11:30.3668593Z",
+  "LastUpdated": "2026-12-08T06:13:42.5770271Z",
   "Downloads": 523149,
-  "TotalSessions": 2160376,
-  "TotalUsers": 4974,
-  "TotalSites": 6923,
-  "TotalCameras": 2633284,
-  "TotalCountries": 72,
+  "TotalSessions": 2210968,
+  "TotalUsers": 5273,
+  "TotalSites": 6559,
+  "TotalCameras": 2629243,
+  "TotalCountries": 68,
   "CommandUsage": [
     {
       "Command": "Add-Bookmark",
-      "InvocationCount": 81,
+      "InvocationCount": 60,
       "UserCount": 2
     },
     {
       "Command": "Add-EvidenceLock",
-      "InvocationCount": 214,
+      "InvocationCount": 239,
       "UserCount": 4
     },
     {
       "Command": "Add-GenericEvent",
       "InvocationCount": 6,
-      "UserCount": 4
+      "UserCount": 3
     },
     {
-      "Command": "Add-Stream",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "Command": "Add-RegisteredService",
+      "InvocationCount": 7,
+      "UserCount": 3
     },
     {
       "Command": "Add-UserDefinedEvent",
-      "InvocationCount": 10,
-      "UserCount": 4
+      "InvocationCount": 7,
+      "UserCount": 5
     },
     {
       "Command": "Add-VmsArchiveStorage",
-      "InvocationCount": 14,
-      "UserCount": 7
+      "InvocationCount": 5,
+      "UserCount": 3
     },
     {
       "Command": "Add-VmsDeviceGroupMember",
-      "InvocationCount": 1023,
-      "UserCount": 379
+      "InvocationCount": 655,
+      "UserCount": 282
+    },
+    {
+      "Command": "Add-VmsFailoverRecorder",
+      "InvocationCount": 2,
+      "UserCount": 2
     },
     {
       "Command": "Add-VmsHardware",
-      "InvocationCount": 577,
-      "UserCount": 100
+      "InvocationCount": 253,
+      "UserCount": 64
     },
     {
       "Command": "Add-VmsLprMatchListEntry",
-      "InvocationCount": 2630,
-      "UserCount": 1
+      "InvocationCount": 2479,
+      "UserCount": 2
     },
     {
       "Command": "Add-VmsRoleClaim",
-      "InvocationCount": 421,
-      "UserCount": 411
+      "InvocationCount": 270,
+      "UserCount": 254
     },
     {
       "Command": "Add-VmsRoleMember",
-      "InvocationCount": 5036,
-      "UserCount": 119
+      "InvocationCount": 8411,
+      "UserCount": 122
     },
     {
       "Command": "Add-VmsStorage",
-      "InvocationCount": 113,
-      "UserCount": 100
+      "InvocationCount": 194,
+      "UserCount": 154
     },
     {
       "Command": "Clear-VmsCache",
-      "InvocationCount": 448,
-      "UserCount": 126
+      "InvocationCount": 5821,
+      "UserCount": 172
     },
     {
       "Command": "Connect-ManagementServer",
-      "InvocationCount": 1806030,
-      "UserCount": 3830
+      "InvocationCount": 1847782,
+      "UserCount": 4084
     },
     {
       "Command": "Connect-Vms",
-      "InvocationCount": 412981,
-      "UserCount": 1347
+      "InvocationCount": 432385,
+      "UserCount": 1534
     },
     {
       "Command": "ConvertFrom-ConfigurationApiProperties",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 8,
+      "UserCount": 3
     },
     {
       "Command": "ConvertFrom-GisPoint",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 2,
+      "UserCount": 2
     },
     {
       "Command": "ConvertFrom-Snapshot",
-      "InvocationCount": 1327,
-      "UserCount": 15
-    },
-    {
-      "Command": "Copy-VmsClientProfile",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 43,
+      "UserCount": 22
     },
     {
       "Command": "Copy-VmsView",
-      "InvocationCount": 3,
-      "UserCount": 1
-    },
-    {
-      "Command": "Copy-VmsViewGroup",
       "InvocationCount": 1,
       "UserCount": 1
     },
     {
       "Command": "Disconnect-ManagementServer",
-      "InvocationCount": 1568939,
-      "UserCount": 1688
+      "InvocationCount": 1579268,
+      "UserCount": 1761
     },
     {
       "Command": "Disconnect-Vms",
-      "InvocationCount": 341248,
-      "UserCount": 314
+      "InvocationCount": 335412,
+      "UserCount": 372
     },
     {
       "Command": "Export-VmsClientProfile",
-      "InvocationCount": 4,
-      "UserCount": 4
+      "InvocationCount": 7,
+      "UserCount": 6
     },
     {
       "Command": "Export-VmsHardware",
-      "InvocationCount": 23096,
-      "UserCount": 133
+      "InvocationCount": 23492,
+      "UserCount": 152
     },
     {
       "Command": "Export-VmsLicenseRequest",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 3,
+      "UserCount": 2
     },
     {
       "Command": "Export-VmsRole",
-      "InvocationCount": 23,
+      "InvocationCount": 26,
       "UserCount": 19
     },
     {
       "Command": "Export-VmsRule",
-      "InvocationCount": 9,
-      "UserCount": 9
+      "InvocationCount": 106,
+      "UserCount": 16
     },
     {
       "Command": "Export-VmsViewGroup",
@@ -154,128 +149,113 @@
     },
     {
       "Command": "Find-ConfigurationItem",
-      "InvocationCount": 33064,
-      "UserCount": 525
-    },
-    {
-      "Command": "Find-VmsVideoOSItem",
-      "InvocationCount": 2,
-      "UserCount": 2
+      "InvocationCount": 32675,
+      "UserCount": 533
     },
     {
       "Command": "Find-XProtectDevice",
-      "InvocationCount": 5,
-      "UserCount": 5
+      "InvocationCount": 6,
+      "UserCount": 6
     },
     {
       "Command": "Get-AlarmLine",
-      "InvocationCount": 1957,
-      "UserCount": 34
+      "InvocationCount": 3494,
+      "UserCount": 19
     },
     {
       "Command": "Get-AlarmStatistics",
-      "InvocationCount": 5,
-      "UserCount": 3
-    },
-    {
-      "Command": "Get-BankTable",
       "InvocationCount": 1,
       "UserCount": 1
     },
     {
       "Command": "Get-Bookmark",
-      "InvocationCount": 369,
-      "UserCount": 7
+      "InvocationCount": 28,
+      "UserCount": 4
     },
     {
       "Command": "Get-CameraRecordingStats",
-      "InvocationCount": 69,
-      "UserCount": 23
+      "InvocationCount": 101,
+      "UserCount": 20
     },
     {
       "Command": "Get-CameraSetting",
-      "InvocationCount": 9,
+      "InvocationCount": 10,
       "UserCount": 4
     },
     {
       "Command": "Get-ConfigurationItem",
-      "InvocationCount": 21634,
-      "UserCount": 76
+      "InvocationCount": 24450,
+      "UserCount": 173
     },
     {
       "Command": "Get-ConfigurationItemProperty",
-      "InvocationCount": 21349,
-      "UserCount": 3
+      "InvocationCount": 21381,
+      "UserCount": 10
     },
     {
       "Command": "Get-CurrentDeviceStatus",
-      "InvocationCount": 64394,
-      "UserCount": 17
+      "InvocationCount": 81137,
+      "UserCount": 18
     },
     {
       "Command": "Get-DeviceAcl",
-      "InvocationCount": 171000,
-      "UserCount": 1988
+      "InvocationCount": 185694,
+      "UserCount": 2133
     },
     {
       "Command": "Get-EventLine",
-      "InvocationCount": 50,
-      "UserCount": 6
-    },
-    {
-      "Command": "Get-EvidenceLock",
-      "InvocationCount": 422,
-      "UserCount": 14
-    },
-    {
-      "Command": "Get-GenericEvent",
-      "InvocationCount": 7,
+      "InvocationCount": 5,
       "UserCount": 3
     },
     {
-      "Command": "Get-GenericEventDataSource",
-      "InvocationCount": 52,
+      "Command": "Get-EvidenceLock",
+      "InvocationCount": 431,
+      "UserCount": 15
+    },
+    {
+      "Command": "Get-GenericEvent",
+      "InvocationCount": 23,
       "UserCount": 5
     },
     {
-      "Command": "Get-HardwareSetting",
-      "InvocationCount": 6909,
-      "UserCount": 268
+      "Command": "Get-GenericEventDataSource",
+      "InvocationCount": 273,
+      "UserCount": 7
     },
     {
-      "Command": "Get-IAlarmClient",
+      "Command": "Get-HardwareSetting",
+      "InvocationCount": 7358,
+      "UserCount": 234
+    },
+    {
+      "Command": "Get-IConfigurationService",
       "InvocationCount": 1,
       "UserCount": 1
     },
     {
       "Command": "Get-IServerCommandService",
-      "InvocationCount": 138460,
-      "UserCount": 1203
+      "InvocationCount": 146753,
+      "UserCount": 1234
     },
     {
       "Command": "Get-ItemState",
-      "InvocationCount": 324223,
-      "UserCount": 134
-    },
-    {
-      "Command": "Get-Kind",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 321367,
+      "UserCount": 138
     },
     {
       "Command": "Get-LoginSettings",
-      "InvocationCount": 39,
-      "UserCount": 7
+      "InvocationCount": 150,
+      "UserCount": 19
     },
     {
       "Command": "Get-ManagementServerConfig",
-      "InvocationCount": 26,
-      "UserCount": 5
+      "InvocationCount": 3,
+      "UserCount": 3
     },
     {
       "Command": "Get-MetadataSetting",
-      "InvocationCount": 2,
-      "UserCount": 2
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Get-MethodInfo",
@@ -283,494 +263,489 @@
       "UserCount": 1
     },
     {
-      "Command": "Get-MipMessageIdList",
-      "InvocationCount": 2,
-      "UserCount": 1
+      "Command": "Get-MobileServerInfo",
+      "InvocationCount": 99,
+      "UserCount": 14
     },
     {
-      "Command": "Get-MobileServerInfo",
-      "InvocationCount": 75,
-      "UserCount": 18
+      "Command": "Get-OverallSecurity",
+      "InvocationCount": 8,
+      "UserCount": 4
     },
     {
       "Command": "Get-PlatformItem",
-      "InvocationCount": 2,
-      "UserCount": 2
+      "InvocationCount": 20,
+      "UserCount": 3
     },
     {
       "Command": "Get-PlaybackInfo",
-      "InvocationCount": 53445,
-      "UserCount": 983
+      "InvocationCount": 65274,
+      "UserCount": 1022
     },
     {
       "Command": "Get-RecorderConfig",
-      "InvocationCount": 4937,
-      "UserCount": 1210
+      "InvocationCount": 3598,
+      "UserCount": 128
     },
     {
       "Command": "Get-RecorderStatusService2",
-      "InvocationCount": 306955,
-      "UserCount": 75
+      "InvocationCount": 371149,
+      "UserCount": 78
     },
     {
       "Command": "Get-RegisteredService",
-      "InvocationCount": 8717,
-      "UserCount": 13
+      "InvocationCount": 8753,
+      "UserCount": 19
     },
     {
       "Command": "Get-SequenceData",
-      "InvocationCount": 113918,
-      "UserCount": 980
+      "InvocationCount": 137519,
+      "UserCount": 1047
     },
     {
       "Command": "Get-Snapshot",
-      "InvocationCount": 938174,
-      "UserCount": 535
+      "InvocationCount": 914710,
+      "UserCount": 569
     },
     {
       "Command": "Get-Stream",
-      "InvocationCount": 6,
-      "UserCount": 2
+      "InvocationCount": 10,
+      "UserCount": 5
+    },
+    {
+      "Command": "Get-StreamProperties",
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Get-UserDefinedEvent",
-      "InvocationCount": 5156,
-      "UserCount": 18
-    },
-    {
-      "Command": "Get-VideoDeviceStatistics",
-      "InvocationCount": 752,
+      "InvocationCount": 5112,
       "UserCount": 20
     },
     {
+      "Command": "Get-VideoDeviceStatistics",
+      "InvocationCount": 3276,
+      "UserCount": 21
+    },
+    {
       "Command": "Get-VideoSource",
-      "InvocationCount": 5,
+      "InvocationCount": 6,
       "UserCount": 1
     },
     {
       "Command": "Get-VmsAlarmDefinition",
-      "InvocationCount": 92,
-      "UserCount": 32
+      "InvocationCount": 372,
+      "UserCount": 34
     },
     {
       "Command": "Get-VmsArchiveStorage",
-      "InvocationCount": 286776,
-      "UserCount": 150
+      "InvocationCount": 372410,
+      "UserCount": 234
     },
     {
       "Command": "Get-VmsBasicUser",
-      "InvocationCount": 9947,
-      "UserCount": 98
+      "InvocationCount": 13666,
+      "UserCount": 136
     },
     {
       "Command": "Get-VmsBasicUserClaim",
-      "InvocationCount": 29,
-      "UserCount": 1
+      "InvocationCount": 30,
+      "UserCount": 2
     },
     {
       "Command": "Get-VmsCamera",
-      "InvocationCount": 1130267,
-      "UserCount": 3097
+      "InvocationCount": 1198158,
+      "UserCount": 3372
     },
     {
       "Command": "Get-VmsCameraMotion",
-      "InvocationCount": 67,
-      "UserCount": 12
-    },
-    {
-      "Command": "Get-VmsCameraReport",
-      "InvocationCount": 119163,
-      "UserCount": 1240
-    },
-    {
-      "Command": "Get-VmsCameraStream",
-      "InvocationCount": 2761,
-      "UserCount": 165
-    },
-    {
-      "Command": "Get-VmsClientProfile",
-      "InvocationCount": 33,
-      "UserCount": 18
-    },
-    {
-      "Command": "Get-VmsClientProfileAttributes",
-      "InvocationCount": 10,
-      "UserCount": 3
-    },
-    {
-      "Command": "Get-VmsConnectionProfile",
-      "InvocationCount": 232914,
-      "UserCount": 51
-    },
-    {
-      "Command": "Get-VmsConnectionString",
-      "InvocationCount": 12,
-      "UserCount": 11
-    },
-    {
-      "Command": "Get-VmsDevice",
-      "InvocationCount": 814,
-      "UserCount": 42
-    },
-    {
-      "Command": "Get-VmsDeviceEvent",
-      "InvocationCount": 98,
-      "UserCount": 50
-    },
-    {
-      "Command": "Get-VmsDeviceGeneralSetting",
-      "InvocationCount": 1171,
-      "UserCount": 28
-    },
-    {
-      "Command": "Get-VmsDeviceGroup",
-      "InvocationCount": 178889,
-      "UserCount": 2197
-    },
-    {
-      "Command": "Get-VmsDeviceGroupMember",
-      "InvocationCount": 4152,
-      "UserCount": 158
-    },
-    {
-      "Command": "Get-VmsDeviceStatus",
-      "InvocationCount": 369367,
-      "UserCount": 159
-    },
-    {
-      "Command": "Get-VmsDeviceStreamSetting",
-      "InvocationCount": 334,
-      "UserCount": 15
-    },
-    {
-      "Command": "Get-VmsFailoverGroup",
-      "InvocationCount": 1210,
+      "InvocationCount": 145,
       "UserCount": 19
     },
     {
+      "Command": "Get-VmsCameraReport",
+      "InvocationCount": 126853,
+      "UserCount": 1278
+    },
+    {
+      "Command": "Get-VmsCameraStream",
+      "InvocationCount": 4617,
+      "UserCount": 304
+    },
+    {
+      "Command": "Get-VmsClientProfile",
+      "InvocationCount": 48,
+      "UserCount": 13
+    },
+    {
+      "Command": "Get-VmsClientProfileAttributes",
+      "InvocationCount": 34,
+      "UserCount": 9
+    },
+    {
+      "Command": "Get-VmsConnectionProfile",
+      "InvocationCount": 225381,
+      "UserCount": 48
+    },
+    {
+      "Command": "Get-VmsConnectionString",
+      "InvocationCount": 3,
+      "UserCount": 3
+    },
+    {
+      "Command": "Get-VmsDevice",
+      "InvocationCount": 816,
+      "UserCount": 37
+    },
+    {
+      "Command": "Get-VmsDeviceEvent",
+      "InvocationCount": 115,
+      "UserCount": 48
+    },
+    {
+      "Command": "Get-VmsDeviceGeneralSetting",
+      "InvocationCount": 3069,
+      "UserCount": 57
+    },
+    {
+      "Command": "Get-VmsDeviceGroup",
+      "InvocationCount": 198365,
+      "UserCount": 2410
+    },
+    {
+      "Command": "Get-VmsDeviceGroupMember",
+      "InvocationCount": 8840,
+      "UserCount": 202
+    },
+    {
+      "Command": "Get-VmsDeviceStatus",
+      "InvocationCount": 349971,
+      "UserCount": 202
+    },
+    {
+      "Command": "Get-VmsDeviceStreamSetting",
+      "InvocationCount": 79,
+      "UserCount": 19
+    },
+    {
+      "Command": "Get-VmsFailoverGroup",
+      "InvocationCount": 14756,
+      "UserCount": 20
+    },
+    {
       "Command": "Get-VmsFailoverRecorder",
-      "InvocationCount": 2297,
-      "UserCount": 23
+      "InvocationCount": 12073,
+      "UserCount": 31
     },
     {
       "Command": "Get-VmsHardware",
-      "InvocationCount": 480867,
-      "UserCount": 2900
+      "InvocationCount": 577297,
+      "UserCount": 3153
     },
     {
       "Command": "Get-VmsHardwareDriver",
-      "InvocationCount": 1324,
-      "UserCount": 172
+      "InvocationCount": 1065,
+      "UserCount": 166
     },
     {
       "Command": "Get-VmsHardwarePassword",
-      "InvocationCount": 3392,
-      "UserCount": 114
-    },
-    {
-      "Command": "Get-VmsIServiceRegistrationService",
-      "InvocationCount": 4,
-      "UserCount": 1
+      "InvocationCount": 3633,
+      "UserCount": 154
     },
     {
       "Command": "Get-VmsInput",
-      "InvocationCount": 38,
-      "UserCount": 16
+      "InvocationCount": 42,
+      "UserCount": 21
     },
     {
       "Command": "Get-VmsLicenseDetails",
-      "InvocationCount": 48579,
-      "UserCount": 147
+      "InvocationCount": 53377,
+      "UserCount": 123
     },
     {
       "Command": "Get-VmsLicenseInfo",
-      "InvocationCount": 87380,
-      "UserCount": 109
+      "InvocationCount": 158879,
+      "UserCount": 139
     },
     {
       "Command": "Get-VmsLicenseOverview",
-      "InvocationCount": 52823,
-      "UserCount": 188
+      "InvocationCount": 59272,
+      "UserCount": 172
     },
     {
       "Command": "Get-VmsLicensedProducts",
-      "InvocationCount": 2722,
-      "UserCount": 119
+      "InvocationCount": 9758,
+      "UserCount": 77
     },
     {
       "Command": "Get-VmsLog",
-      "InvocationCount": 10272,
-      "UserCount": 91
+      "InvocationCount": 14368,
+      "UserCount": 137
     },
     {
       "Command": "Get-VmsLoginProvider",
-      "InvocationCount": 617,
-      "UserCount": 447
+      "InvocationCount": 608,
+      "UserCount": 491
     },
     {
       "Command": "Get-VmsLprEvent",
-      "InvocationCount": 48,
-      "UserCount": 4
+      "InvocationCount": 339,
+      "UserCount": 5
     },
     {
       "Command": "Get-VmsLprMatchList",
-      "InvocationCount": 2630,
+      "InvocationCount": 2482,
+      "UserCount": 3
+    },
+    {
+      "Command": "Get-VmsLprMatchListEntry",
+      "InvocationCount": 3,
       "UserCount": 1
     },
     {
       "Command": "Get-VmsManagementServer",
-      "InvocationCount": 468888,
-      "UserCount": 2301
+      "InvocationCount": 548009,
+      "UserCount": 2523
     },
     {
       "Command": "Get-VmsMetadata",
-      "InvocationCount": 2096,
-      "UserCount": 54
-    },
-    {
-      "Command": "Get-VmsMetadataLiveRecord",
-      "InvocationCount": 16,
-      "UserCount": 3
+      "InvocationCount": 1522,
+      "UserCount": 68
     },
     {
       "Command": "Get-VmsMetadataRecord",
-      "InvocationCount": 254,
-      "UserCount": 8
+      "InvocationCount": 787,
+      "UserCount": 5
     },
     {
       "Command": "Get-VmsMicrophone",
-      "InvocationCount": 1771,
-      "UserCount": 35
+      "InvocationCount": 1439,
+      "UserCount": 39
     },
     {
       "Command": "Get-VmsModuleConfig",
-      "InvocationCount": 20908,
-      "UserCount": 21
+      "InvocationCount": 22213,
+      "UserCount": 22
     },
     {
       "Command": "Get-VmsOutput",
-      "InvocationCount": 34,
-      "UserCount": 15
+      "InvocationCount": 42,
+      "UserCount": 19
     },
     {
       "Command": "Get-VmsParentItem",
-      "InvocationCount": 281,
-      "UserCount": 53
+      "InvocationCount": 251,
+      "UserCount": 82
     },
     {
       "Command": "Get-VmsRecordingServer",
-      "InvocationCount": 913016,
-      "UserCount": 3249
+      "InvocationCount": 1021764,
+      "UserCount": 3513
+    },
+    {
+      "Command": "Get-VmsRestrictedMedia",
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Get-VmsRole",
-      "InvocationCount": 178670,
-      "UserCount": 2157
+      "InvocationCount": 197354,
+      "UserCount": 2369
     },
     {
       "Command": "Get-VmsRoleClaim",
-      "InvocationCount": 170673,
-      "UserCount": 1956
+      "InvocationCount": 186337,
+      "UserCount": 2118
     },
     {
       "Command": "Get-VmsRoleMember",
-      "InvocationCount": 3323,
-      "UserCount": 158
+      "InvocationCount": 2773,
+      "UserCount": 181
     },
     {
       "Command": "Get-VmsRoleOverallSecurity",
-      "InvocationCount": 173508,
-      "UserCount": 2007
+      "InvocationCount": 188617,
+      "UserCount": 2214
     },
     {
       "Command": "Get-VmsRule",
-      "InvocationCount": 174449,
-      "UserCount": 2089
+      "InvocationCount": 193323,
+      "UserCount": 2316
     },
     {
       "Command": "Get-VmsSite",
-      "InvocationCount": 5858,
-      "UserCount": 108
+      "InvocationCount": 6463,
+      "UserCount": 144
     },
     {
       "Command": "Get-VmsSiteInfo",
-      "InvocationCount": 40,
+      "InvocationCount": 50,
       "UserCount": 35
     },
     {
       "Command": "Get-VmsSpeaker",
-      "InvocationCount": 1694,
-      "UserCount": 29
+      "InvocationCount": 1429,
+      "UserCount": 38
     },
     {
       "Command": "Get-VmsStorage",
-      "InvocationCount": 467734,
-      "UserCount": 2245
+      "InvocationCount": 577086,
+      "UserCount": 2527
     },
     {
       "Command": "Get-VmsStorageRetention",
-      "InvocationCount": 6094,
-      "UserCount": 61
+      "InvocationCount": 7738,
+      "UserCount": 79
     },
     {
       "Command": "Get-VmsSystemLicense",
-      "InvocationCount": 1146,
-      "UserCount": 15
-    },
-    {
-      "Command": "Get-VmsToken",
-      "InvocationCount": 487513,
-      "UserCount": 1301
-    },
-    {
-      "Command": "Get-VmsVideoOSItem",
-      "InvocationCount": 85,
-      "UserCount": 7
-    },
-    {
-      "Command": "Get-VmsView",
-      "InvocationCount": 344,
-      "UserCount": 93
-    },
-    {
-      "Command": "Get-VmsViewGroup",
-      "InvocationCount": 114338,
-      "UserCount": 2038
-    },
-    {
-      "Command": "Get-VmsViewGroupAcl",
-      "InvocationCount": 112340,
-      "UserCount": 1984
-    },
-    {
-      "Command": "Get-VmsWebhook",
-      "InvocationCount": 5,
-      "UserCount": 4
-    },
-    {
-      "Command": "Get-WhoIsOnline",
-      "InvocationCount": 2756,
-      "UserCount": 6
-    },
-    {
-      "Command": "Import-VmsClientProfile",
-      "InvocationCount": 44,
+      "InvocationCount": 3086,
       "UserCount": 25
     },
     {
+      "Command": "Get-VmsToken",
+      "InvocationCount": 571253,
+      "UserCount": 1338
+    },
+    {
+      "Command": "Get-VmsVideoOSItem",
+      "InvocationCount": 558,
+      "UserCount": 19
+    },
+    {
+      "Command": "Get-VmsView",
+      "InvocationCount": 381,
+      "UserCount": 39
+    },
+    {
+      "Command": "Get-VmsViewGroup",
+      "InvocationCount": 189757,
+      "UserCount": 2218
+    },
+    {
+      "Command": "Get-VmsViewGroupAcl",
+      "InvocationCount": 187706,
+      "UserCount": 2151
+    },
+    {
+      "Command": "Get-VmsWebhook",
+      "InvocationCount": 18,
+      "UserCount": 2
+    },
+    {
+      "Command": "Get-WhoIsOnline",
+      "InvocationCount": 2776,
+      "UserCount": 5
+    },
+    {
+      "Command": "Import-VmsClientProfile",
+      "InvocationCount": 27,
+      "UserCount": 27
+    },
+    {
       "Command": "Import-VmsHardware",
-      "InvocationCount": 122,
-      "UserCount": 58
+      "InvocationCount": 119,
+      "UserCount": 59
     },
     {
       "Command": "Import-VmsLicense",
-      "InvocationCount": 1,
-      "UserCount": 1
-    },
-    {
-      "Command": "Import-VmsLprMatchList",
-      "InvocationCount": 1,
+      "InvocationCount": 2,
       "UserCount": 1
     },
     {
       "Command": "Import-VmsRole",
-      "InvocationCount": 50,
-      "UserCount": 33
+      "InvocationCount": 39,
+      "UserCount": 35
     },
     {
       "Command": "Import-VmsRule",
-      "InvocationCount": 2,
-      "UserCount": 1
-    },
-    {
-      "Command": "Import-VmsViewGroup",
-      "InvocationCount": 20,
-      "UserCount": 8
-    },
-    {
-      "Command": "Install-StableFPS",
-      "InvocationCount": 58,
-      "UserCount": 57
-    },
-    {
-      "Command": "Invoke-Method",
-      "InvocationCount": 21381,
-      "UserCount": 11
-    },
-    {
-      "Command": "Invoke-ServerConfigurator",
-      "InvocationCount": 153,
-      "UserCount": 140
-    },
-    {
-      "Command": "Invoke-VmsLicenseActivation",
-      "InvocationCount": 2,
-      "UserCount": 2
-    },
-    {
-      "Command": "Join-VmsDeviceGroupPath",
       "InvocationCount": 4,
       "UserCount": 4
     },
     {
-      "Command": "Move-VmsHardware",
-      "InvocationCount": 31,
+      "Command": "Import-VmsViewGroup",
+      "InvocationCount": 12,
+      "UserCount": 4
+    },
+    {
+      "Command": "Install-StableFPS",
+      "InvocationCount": 7,
       "UserCount": 7
     },
     {
-      "Command": "New-Alarm",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "Command": "Invoke-Method",
+      "InvocationCount": 22956,
+      "UserCount": 82
+    },
+    {
+      "Command": "Invoke-ServerConfigurator",
+      "InvocationCount": 33,
+      "UserCount": 21
+    },
+    {
+      "Command": "Invoke-VmsLicenseActivation",
+      "InvocationCount": 39,
+      "UserCount": 8
+    },
+    {
+      "Command": "Join-VmsDeviceGroupPath",
+      "InvocationCount": 9,
+      "UserCount": 6
+    },
+    {
+      "Command": "Move-VmsHardware",
+      "InvocationCount": 28,
+      "UserCount": 12
     },
     {
       "Command": "New-AlarmCondition",
-      "InvocationCount": 1959,
-      "UserCount": 25
+      "InvocationCount": 3371,
+      "UserCount": 15
     },
     {
       "Command": "New-AlarmOrder",
-      "InvocationCount": 73,
-      "UserCount": 14
+      "InvocationCount": 161,
+      "UserCount": 7
     },
     {
       "Command": "New-VmsAlarmDefinition",
-      "InvocationCount": 21,
-      "UserCount": 9
+      "InvocationCount": 14,
+      "UserCount": 6
     },
     {
       "Command": "New-VmsBasicUser",
-      "InvocationCount": 76,
-      "UserCount": 40
+      "InvocationCount": 97,
+      "UserCount": 75
     },
     {
-      "Command": "New-VmsClientProfile",
+      "Command": "New-VmsDeviceGroup",
+      "InvocationCount": 1965,
+      "UserCount": 310
+    },
+    {
+      "Command": "New-VmsLprMatchList",
       "InvocationCount": 1,
       "UserCount": 1
     },
     {
-      "Command": "New-VmsDeviceGroup",
-      "InvocationCount": 321,
-      "UserCount": 231
-    },
-    {
       "Command": "New-VmsRole",
-      "InvocationCount": 526,
-      "UserCount": 454
+      "InvocationCount": 336,
+      "UserCount": 315
     },
     {
       "Command": "New-VmsRule",
-      "InvocationCount": 128,
-      "UserCount": 121
+      "InvocationCount": 205,
+      "UserCount": 190
     },
     {
       "Command": "New-VmsView",
-      "InvocationCount": 226,
-      "UserCount": 83
+      "InvocationCount": 209,
+      "UserCount": 29
     },
     {
       "Command": "New-VmsViewGroup",
-      "InvocationCount": 173,
-      "UserCount": 75
+      "InvocationCount": 70,
+      "UserCount": 22
     },
     {
       "Command": "New-VmsWebhook",
@@ -784,13 +759,8 @@
     },
     {
       "Command": "Remove-RegisteredService",
-      "InvocationCount": 2,
-      "UserCount": 2
-    },
-    {
-      "Command": "Remove-UserDefinedEvent",
-      "InvocationCount": 2,
-      "UserCount": 2
+      "InvocationCount": 6,
+      "UserCount": 3
     },
     {
       "Command": "Remove-VmsAlarmDefinition",
@@ -798,139 +768,149 @@
       "UserCount": 2
     },
     {
-      "Command": "Remove-VmsArchiveStorage",
+      "Command": "Remove-VmsBasicUser",
+      "InvocationCount": 17,
+      "UserCount": 10
+    },
+    {
+      "Command": "Remove-VmsConnectionProfile",
+      "InvocationCount": 16,
+      "UserCount": 5
+    },
+    {
+      "Command": "Remove-VmsDeviceGroup",
+      "InvocationCount": 104,
+      "UserCount": 36
+    },
+    {
+      "Command": "Remove-VmsDeviceGroupMember",
+      "InvocationCount": 285,
+      "UserCount": 161
+    },
+    {
+      "Command": "Remove-VmsFailoverGroup",
       "InvocationCount": 1,
       "UserCount": 1
     },
     {
-      "Command": "Remove-VmsBasicUser",
-      "InvocationCount": 38,
-      "UserCount": 18
-    },
-    {
-      "Command": "Remove-VmsConnectionProfile",
-      "InvocationCount": 7,
-      "UserCount": 2
-    },
-    {
-      "Command": "Remove-VmsDeviceGroup",
-      "InvocationCount": 78,
-      "UserCount": 34
-    },
-    {
-      "Command": "Remove-VmsDeviceGroupMember",
-      "InvocationCount": 365,
-      "UserCount": 230
+      "Command": "Remove-VmsFailoverRecorder",
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Remove-VmsHardware",
-      "InvocationCount": 52,
-      "UserCount": 26
+      "InvocationCount": 35,
+      "UserCount": 16
+    },
+    {
+      "Command": "Remove-VmsLprMatchList",
+      "InvocationCount": 1,
+      "UserCount": 1
+    },
+    {
+      "Command": "Remove-VmsLprMatchListEntry",
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Remove-VmsRole",
-      "InvocationCount": 75,
-      "UserCount": 27
-    },
-    {
-      "Command": "Remove-VmsRoleClaim",
-      "InvocationCount": 2,
-      "UserCount": 2
+      "InvocationCount": 31,
+      "UserCount": 26
     },
     {
       "Command": "Remove-VmsRoleMember",
-      "InvocationCount": 3903,
-      "UserCount": 10
+      "InvocationCount": 7587,
+      "UserCount": 14
     },
     {
       "Command": "Remove-VmsRule",
       "InvocationCount": 4,
-      "UserCount": 3
+      "UserCount": 4
     },
     {
       "Command": "Remove-VmsStorage",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 6,
+      "UserCount": 6
     },
     {
       "Command": "Remove-VmsView",
-      "InvocationCount": 112,
-      "UserCount": 57
+      "InvocationCount": 150,
+      "UserCount": 6
     },
     {
       "Command": "Remove-VmsViewGroup",
       "InvocationCount": 28,
-      "UserCount": 13
+      "UserCount": 11
     },
     {
       "Command": "Resize-Image",
-      "InvocationCount": 1327,
-      "UserCount": 15
+      "InvocationCount": 40,
+      "UserCount": 22
     },
     {
       "Command": "Resolve-VmsDeviceGroupPath",
-      "InvocationCount": 358,
-      "UserCount": 18
+      "InvocationCount": 242,
+      "UserCount": 25
     },
     {
       "Command": "Save-VmsConnectionProfile",
-      "InvocationCount": 11,
-      "UserCount": 8
-    },
-    {
-      "Command": "Select-Camera",
-      "InvocationCount": 37,
-      "UserCount": 24
-    },
-    {
-      "Command": "Select-VmsSite",
-      "InvocationCount": 2517,
-      "UserCount": 14
-    },
-    {
-      "Command": "Send-Alarm",
-      "InvocationCount": 1,
-      "UserCount": 1
-    },
-    {
-      "Command": "Send-GenericEvent",
-      "InvocationCount": 10963,
+      "InvocationCount": 6,
       "UserCount": 5
     },
     {
-      "Command": "Send-MipMessage",
-      "InvocationCount": 5,
-      "UserCount": 3
+      "Command": "Select-Camera",
+      "InvocationCount": 46,
+      "UserCount": 27
     },
     {
-      "Command": "Send-UserDefinedEvent",
-      "InvocationCount": 5059,
-      "UserCount": 8
+      "Command": "Select-VideoOSItem",
+      "InvocationCount": 8,
+      "UserCount": 5
     },
     {
-      "Command": "Set-CameraSetting",
-      "InvocationCount": 2,
+      "Command": "Select-VmsSite",
+      "InvocationCount": 3254,
+      "UserCount": 17
+    },
+    {
+      "Command": "Send-GenericEvent",
+      "InvocationCount": 8501,
       "UserCount": 2
     },
     {
+      "Command": "Send-MipMessage",
+      "InvocationCount": 6,
+      "UserCount": 4
+    },
+    {
+      "Command": "Send-UserDefinedEvent",
+      "InvocationCount": 4820,
+      "UserCount": 10
+    },
+    {
+      "Command": "Set-CameraSetting",
+      "InvocationCount": 10,
+      "UserCount": 7
+    },
+    {
       "Command": "Set-ConfigurationItem",
-      "InvocationCount": 28,
+      "InvocationCount": 27,
       "UserCount": 17
     },
     {
       "Command": "Set-ConfigurationItemProperty",
-      "InvocationCount": 12,
-      "UserCount": 7
+      "InvocationCount": 15,
+      "UserCount": 6
     },
     {
       "Command": "Set-DeviceAcl",
-      "InvocationCount": 570,
-      "UserCount": 264
+      "InvocationCount": 269,
+      "UserCount": 122
     },
     {
       "Command": "Set-HardwareSetting",
-      "InvocationCount": 144,
-      "UserCount": 62
+      "InvocationCount": 14,
+      "UserCount": 9
     },
     {
       "Command": "Set-MetadataSetting",
@@ -938,79 +918,84 @@
       "UserCount": 2
     },
     {
+      "Command": "Set-OverallSecurity",
+      "InvocationCount": 1,
+      "UserCount": 1
+    },
+    {
       "Command": "Set-VmsAlarmDefinition",
-      "InvocationCount": 2,
+      "InvocationCount": 4,
       "UserCount": 2
     },
     {
       "Command": "Set-VmsBasicUser",
-      "InvocationCount": 12,
-      "UserCount": 5
+      "InvocationCount": 29,
+      "UserCount": 27
     },
     {
       "Command": "Set-VmsCamera",
-      "InvocationCount": 909,
-      "UserCount": 140
+      "InvocationCount": 2643,
+      "UserCount": 139
     },
     {
       "Command": "Set-VmsCameraMotion",
-      "InvocationCount": 63,
-      "UserCount": 9
+      "InvocationCount": 65,
+      "UserCount": 10
     },
     {
       "Command": "Set-VmsCameraStream",
-      "InvocationCount": 269,
-      "UserCount": 80
-    },
-    {
-      "Command": "Set-VmsClientProfile",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 1845,
+      "UserCount": 147
     },
     {
       "Command": "Set-VmsClientProfileAttributes",
       "InvocationCount": 3,
-      "UserCount": 1
+      "UserCount": 3
     },
     {
       "Command": "Set-VmsDevice",
-      "InvocationCount": 290,
-      "UserCount": 9
+      "InvocationCount": 13,
+      "UserCount": 7
     },
     {
       "Command": "Set-VmsDeviceEvent",
-      "InvocationCount": 29,
+      "InvocationCount": 23,
       "UserCount": 13
     },
     {
       "Command": "Set-VmsDeviceGeneralSetting",
-      "InvocationCount": 19,
-      "UserCount": 5
+      "InvocationCount": 21,
+      "UserCount": 11
     },
     {
       "Command": "Set-VmsDeviceGroup",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 2,
+      "UserCount": 2
     },
     {
       "Command": "Set-VmsDeviceStorage",
-      "InvocationCount": 315,
-      "UserCount": 15
+      "InvocationCount": 39,
+      "UserCount": 19
     },
     {
       "Command": "Set-VmsDeviceStreamSetting",
-      "InvocationCount": 320,
-      "UserCount": 13
+      "InvocationCount": 30,
+      "UserCount": 9
+    },
+    {
+      "Command": "Set-VmsFailoverRecorder",
+      "InvocationCount": 2,
+      "UserCount": 2
     },
     {
       "Command": "Set-VmsHardware",
-      "InvocationCount": 352,
-      "UserCount": 62
+      "InvocationCount": 489,
+      "UserCount": 69
     },
     {
       "Command": "Set-VmsHardwareDriver",
-      "InvocationCount": 370,
-      "UserCount": 54
+      "InvocationCount": 170,
+      "UserCount": 50
     },
     {
       "Command": "Set-VmsInput",
@@ -1018,94 +1003,89 @@
       "UserCount": 1
     },
     {
-      "Command": "Set-VmsMetadata",
-      "InvocationCount": 296,
-      "UserCount": 14
+      "Command": "Set-VmsLicense",
+      "InvocationCount": 4,
+      "UserCount": 4
     },
     {
-      "Command": "Set-VmsMicrophone",
-      "InvocationCount": 7,
-      "UserCount": 3
+      "Command": "Set-VmsMetadata",
+      "InvocationCount": 19,
+      "UserCount": 11
     },
     {
       "Command": "Set-VmsModuleConfig",
-      "InvocationCount": 47,
-      "UserCount": 46
+      "InvocationCount": 52,
+      "UserCount": 52
     },
     {
       "Command": "Set-VmsRecordingServer",
-      "InvocationCount": 3,
-      "UserCount": 3
+      "InvocationCount": 6,
+      "UserCount": 5
     },
     {
       "Command": "Set-VmsRole",
-      "InvocationCount": 9,
-      "UserCount": 8
+      "InvocationCount": 263,
+      "UserCount": 254
     },
     {
       "Command": "Set-VmsRoleOverallSecurity",
-      "InvocationCount": 689,
-      "UserCount": 553
+      "InvocationCount": 280,
+      "UserCount": 234
     },
     {
       "Command": "Set-VmsRule",
-      "InvocationCount": 46,
-      "UserCount": 26
+      "InvocationCount": 27,
+      "UserCount": 27
     },
     {
       "Command": "Set-VmsSpeaker",
-      "InvocationCount": 6,
-      "UserCount": 2
+      "InvocationCount": 1,
+      "UserCount": 1
     },
     {
       "Command": "Set-VmsView",
-      "InvocationCount": 24,
-      "UserCount": 11
+      "InvocationCount": 25,
+      "UserCount": 9
     },
     {
       "Command": "Set-VmsViewGroup",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 6,
+      "UserCount": 4
     },
     {
       "Command": "Set-VmsViewGroupAcl",
-      "InvocationCount": 28,
-      "UserCount": 11
+      "InvocationCount": 16,
+      "UserCount": 13
     },
     {
       "Command": "Set-XProtectCertificate",
-      "InvocationCount": 161,
-      "UserCount": 100
+      "InvocationCount": 235,
+      "UserCount": 123
     },
     {
       "Command": "Split-VmsConfigItemPath",
-      "InvocationCount": 3,
-      "UserCount": 1
-    },
-    {
-      "Command": "Split-VmsDeviceGroupPath",
-      "InvocationCount": 1,
-      "UserCount": 1
+      "InvocationCount": 4,
+      "UserCount": 2
     },
     {
       "Command": "Start-Export",
-      "InvocationCount": 2884,
-      "UserCount": 35
+      "InvocationCount": 1402,
+      "UserCount": 47
     },
     {
       "Command": "Start-VmsHardwareScan",
-      "InvocationCount": 144,
-      "UserCount": 17
+      "InvocationCount": 105,
+      "UserCount": 19
     },
     {
       "Command": "Test-Playback",
-      "InvocationCount": 27,
-      "UserCount": 6
+      "InvocationCount": 9,
+      "UserCount": 3
     },
     {
       "Command": "Test-VmsConnection",
-      "InvocationCount": 1074,
-      "UserCount": 26
+      "InvocationCount": 881,
+      "UserCount": 39
     },
     {
       "Command": "Test-VmsLicensedFeature",
@@ -1114,27 +1094,22 @@
     },
     {
       "Command": "Trace-Events",
-      "InvocationCount": 15,
-      "UserCount": 7
+      "InvocationCount": 10,
+      "UserCount": 6
     },
     {
       "Command": "Update-AlarmLine",
-      "InvocationCount": 1896,
-      "UserCount": 15
-    },
-    {
-      "Command": "Update-EvidenceLock",
-      "InvocationCount": 2,
-      "UserCount": 1
+      "InvocationCount": 3325,
+      "UserCount": 8
     },
     {
       "Command": "Update-RegisteredService",
-      "InvocationCount": 3,
+      "InvocationCount": 5,
       "UserCount": 3
     },
     {
       "Command": "Wait-VmsTask",
-      "InvocationCount": 107,
+      "InvocationCount": 61,
       "UserCount": 5
     }
   ]
