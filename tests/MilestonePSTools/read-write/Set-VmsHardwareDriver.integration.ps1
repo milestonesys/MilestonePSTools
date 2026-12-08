@@ -25,4 +25,15 @@ Context 'Set-VmsHardwareDriver' -Skip:($script:SkipReadWriteTests)  {
             $true | Should -BeTrue
         }
     }
+
+    It 'Throws a descriptive error for an unknown driver name instead of a null-reference error (issue #168)' {
+        if ([version](Get-VmsManagementServer).Version -ge '23.1') {
+            $bogusDriverName = 'MilestonePSTools.NoSuchDriver.{0}' -f [guid]::NewGuid()
+            {
+                $script:hw | Set-VmsHardwareDriver -Driver $bogusDriverName -Confirm:$false -ErrorAction Stop
+            } | Should -Throw -ExpectedMessage '*not found on recording server*'
+        } else {
+            $true | Should -BeTrue
+        }
+    }
 }
